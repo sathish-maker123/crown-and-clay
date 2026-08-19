@@ -1,0 +1,4 @@
+import type {Metadata} from "next";import {Cormorant_Garamond,Inter} from "next/font/google";import Header from "@/components/Header";import Footer from "@/components/Footer";import "./globals.css";
+const inter=Inter({subsets:["latin"],variable:"--font-inter"});const cormorant=Cormorant_Garamond({subsets:["latin"],variable:"--font-cormorant",weight:["400","500","600"]});
+export const metadata:Metadata={metadataBase:new URL("https://crownandclay.com"),title:{default:"Crown & Clay | Interior Design Studio",template:"%s | Crown & Clay"},description:"Refined, grounded interiors shaped by natural materials, thoughtful details, and the lives lived within them."};
+export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en"><body className={`${inter.variable} ${cormorant.variable} font-sans`}><Header/>{children}<Footer/></body></html>}
